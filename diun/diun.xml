@@ -15,7 +15,7 @@
   <Category>Tools:Utilities</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/MountainGod2/unraid-templates/main/diun/diun.xml</TemplateURL>
-  <Icon>https://crazymax.dev/diun/assets/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/MountainGod2/unraid-templates/main/images/diun-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
